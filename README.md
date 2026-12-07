@@ -39,3 +39,10 @@ src/
 ├── index.css
 └── main.jsx
 ```
+## GitHub Practice
+
+This section was added while learning Git branches and pull requests.
+
+Project: PocketTrack
+Backend: Supabase
+Version Control: GitHub
